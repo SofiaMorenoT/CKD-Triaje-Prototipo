@@ -55,8 +55,8 @@ El modelo está en `modelo/modelo_triaje.json` (parámetros de la regresión log
 ## Estructura del repositorio
 
 ```
-├── Inicio.py                  Página principal de la aplicación
-├── pages/                     Predicción, predicción por lote, monitoreo y ficha del modelo
+├── Inicio.py                  Punto de entrada de la aplicación (menú de páginas)
+├── paginas/                   Inicio, predicción, predicción por lote, monitoreo y ficha del modelo
 ├── triaje.py                  Motor de puntuación, explicación y monitoreo (PSI)
 ├── comun.py                   Elementos compartidos de la interfaz
 ├── modelo/modelo_triaje.json  Modelo exportado por el notebook de la Fase 6
