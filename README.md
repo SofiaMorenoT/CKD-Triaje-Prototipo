@@ -58,7 +58,9 @@ El modelo está en `modelo/modelo_triaje.json` (parámetros de la regresión log
 ├── Inicio.py                  Punto de entrada de la aplicación (menú de páginas)
 ├── paginas/                   Inicio, predicción, predicción por lote, monitoreo y ficha del modelo
 ├── triaje.py                  Motor de puntuación, explicación y monitoreo (PSI)
-├── comun.py                   Elementos compartidos de la interfaz
+├── comun.py                   Estilo, encabezados y elementos compartidos de la interfaz
+├── .streamlit/config.toml     Tema de la aplicación (colores y tipografías)
+├── static/fonts/              Tipografías Poppins e Inter (licencia SIL OFL)
 ├── modelo/modelo_triaje.json  Modelo exportado por el notebook de la Fase 6
 ├── ejemplos/                  Plantilla y lotes de ejemplo para la aplicación
 ├── notebooks/                 Un notebook por fase de CRISP-DM (2 a 6)

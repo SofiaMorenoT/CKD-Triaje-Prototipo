@@ -1,9 +1,54 @@
 [theme]
 base = "light"
-primaryColor = "#256abf"
+primaryColor = "#0b8396"
 backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f4f7fb"
-textColor = "#0b0b0b"
+secondaryBackgroundColor = "#eef6f8"
+textColor = "#23304a"
+linkColor = "#0b8396"
+borderColor = "#d6e8ec"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "full"
+font = "Inter, sans-serif"
+headingFont = "Poppins, sans-serif"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+chartCategoricalColors = ["#14a4b8", "#f08a4b", "#23304a", "#7fd3df", "#c94f3d"]
+dataframeHeaderBackgroundColor = "#eef6f8"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-400-normal.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-500-normal.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-600-normal.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/fonts/poppins-latin-500-normal.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/fonts/poppins-latin-600-normal.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/fonts/poppins-latin-700-normal.woff2"
+weight = 700
+
+[theme.sidebar]
+backgroundColor = "#f3f9fa"
+secondaryBackgroundColor = "#e2f2f5"
 
 [server]
 maxUploadSize = 20
+enableStaticServing = true
