@@ -82,6 +82,7 @@ Cada notebook guarda sus resultados en una carpeta de Google Drive y el siguient
 
 1. Copie `datos/raw_CKD_dataset.csv` en la carpeta `CKD/salidas_fase2` de su Google Drive.
 2. Abra los notebooks en orden en Colab y ejecute *Entorno de ejecución → Ejecutar todas*. Cada notebook busca la carpeta de la fase anterior y verifica con huellas SHA-256 que los datos no cambiaron.
-3. Para publicar una nueva versión del modelo, copie `CKD/Fase 6/modelo/modelo_triaje.json` en `modelo/` de este repositorio; Streamlit Community Cloud actualiza la aplicación sola.
+3. Las Fases 2 y 3 dan resultados idénticos byte a byte. En las Fases 4 y 5, Optuna y el optimizador de scikit-learn pueden variar en los últimos decimales según la versión de las librerías, y algunas cifras pueden cambiar en 1 o 2 pacientes; por eso la Fase 6 parte de las decisiones aprobadas (C = 4,571 y umbral 0,90) y verifica que el modelo desplegado reproduce el F1-macro documentado (0,968).
+4. Para publicar una nueva versión del modelo, copie `CKD/Fase 6/modelo/modelo_triaje.json` en `modelo/` de este repositorio; Streamlit Community Cloud actualiza la aplicación sola.
 
 **Datos:** *Chronic Kidney Disease (CKD) Dataset* de Kaggle, 25.800 pacientes sintéticos. La semilla es 42 en todas las fases.
