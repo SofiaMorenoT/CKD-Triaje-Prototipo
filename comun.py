@@ -1,4 +1,6 @@
 """Elementos compartidos por las páginas de la aplicación: estilo, encabezados, tarjetas y pie."""
+import base64
+
 import streamlit as st
 
 import triaje
@@ -38,6 +40,7 @@ h1, h2, h3, h4 {{ color: {TINTA}; letter-spacing: -0.01em; }}
 .pill i {{ width: 7px; height: 7px; border-radius: 50%; background: {TURQUESA}; display: inline-block; }}
 .aviso {{ margin-top: 14px; font-size: .8rem; color: {TINTA_SUAVE}; display: flex; gap: 8px; align-items: center; }}
 .aviso b {{ color: #b0612a; font-weight: 600; }}
+.ico-aviso {{ width: 16px; height: 16px; flex: none; }}
 
 /* Tarjetas de métricas, formularios y tablas */
 [data-testid="stMetric"] {{ background: #fff; border: 1px solid #e1eef1; border-radius: 16px; padding: 16px 18px;
@@ -70,6 +73,7 @@ h1, h2, h3, h4 {{ color: {TINTA}; letter-spacing: -0.01em; }}
 
 /* Menú lateral */
 [data-testid="stSidebarNav"] a {{ border-radius: 10px; }}
+[data-testid="stSidebarNav"] [data-testid="stIconMaterial"] {{ color: {TURQUESA}; }}
 [data-testid="stSidebarNav"] a[aria-current="page"] {{ background: {TURQUESA_CLARO}; }}
 [data-testid="stSidebarNav"] a[aria-current="page"] span {{ color: {TURQUESA_OSCURO}; font-weight: 600; }}
 </style>
@@ -91,8 +95,14 @@ def configurar(titulo):
     return None
 
 
+ICONO_AVISO = ('<img class="ico-aviso" alt="" src="data:image/svg+xml;base64,' + base64.b64encode(
+    b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#c0671f" stroke-width="2" '
+    b'stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/>'
+    b'<path d="M12 9v4M12 17h.01"/></svg>').decode() + '">')
+
+
 def aviso_html():
-    return f'<div class="aviso">⚠️ <span><b>Prototipo académico.</b> {AVISO.split(". ", 1)[1]}</span></div>'
+    return f'<div class="aviso">{ICONO_AVISO}<span><b>Prototipo académico.</b> {AVISO.split(". ", 1)[1]}</span></div>'
 
 
 def aviso():

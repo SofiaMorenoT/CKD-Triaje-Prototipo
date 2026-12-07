@@ -4,7 +4,8 @@
 
 **Autores:** Sofía Moreno Trullo · Juan Felipe Ramírez Salazar
 
-> ⚠️ **Prototipo académico.** El modelo se entrenó con un dataset sintético y no debe usarse para decisiones clínicas.
+> [!WARNING]
+> **Prototipo académico.** El modelo se entrenó con un dataset sintético y no debe usarse para decisiones clínicas.
 
 ## Aplicación
 
